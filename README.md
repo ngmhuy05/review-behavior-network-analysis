@@ -81,26 +81,12 @@ Suggested anomaly color scale:
 - Medium: `#FEE08B`
 - High: `#D7191C`
 
-## Web Demo
+## Streamlit Demo
 
-The project includes a lightweight static dashboard in `web/`.
-
-Open directly:
-
-```text
-web/index.html
-```
-
-Or serve locally:
+The project includes an interactive Streamlit demo:
 
 ```bash
-python -m http.server 8000
+streamlit run streamlit_app.py
 ```
 
-Then open:
-
-```text
-http://localhost:8000/web/
-```
-
-The web demo summarizes the project flow, category-level SNA metrics, result figures, and a heuristic risk-score simulator. The simulator is for presentation only; it is not a ground-truth fake-review classifier.
+The app lets users explore category-level SNA metrics, filter suspicious users and communities, adjust a heuristic risk-score formula, and preview result figures. The risk score is for presentation and prioritization only; it is not a ground-truth fake-review classifier.
