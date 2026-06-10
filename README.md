@@ -80,3 +80,27 @@ Suggested anomaly color scale:
 - Low: `#F7F7F7`
 - Medium: `#FEE08B`
 - High: `#D7191C`
+
+## Web Demo
+
+The project includes a lightweight static dashboard in `web/`.
+
+Open directly:
+
+```text
+web/index.html
+```
+
+Or serve locally:
+
+```bash
+python -m http.server 8000
+```
+
+Then open:
+
+```text
+http://localhost:8000/web/
+```
+
+The web demo summarizes the project flow, category-level SNA metrics, result figures, and a heuristic risk-score simulator. The simulator is for presentation only; it is not a ground-truth fake-review classifier.
