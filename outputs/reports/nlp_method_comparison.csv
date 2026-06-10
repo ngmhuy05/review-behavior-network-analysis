@@ -1,0 +1,3 @@
+method,sample_size,spearman_corr_with_rating
+VADER,20000,0.1656166427049126
+TextBlob,20000,0.2941146722292545

@@ -1,0 +1,10 @@
+pandas
+numpy
+networkx
+python-louvain
+vaderSentiment
+tqdm
+scipy
+matplotlib
+seaborn
+textblob

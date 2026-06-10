@@ -1,0 +1,4 @@
+graph,nodes,edges,description
+fiction_full,9038,67029,"Full Fiction filtered graph for metrics, not recommended for direct visualization."
+fiction_visual_top_pagerank,957,6831,Top 1000 PageRank nodes with edge Weight >= 3; used for overview visualization.
+fiction_suspicious_community_33,121,650,"Community 33, selected by highest avg_anomaly_rate among communities with size >= 50."

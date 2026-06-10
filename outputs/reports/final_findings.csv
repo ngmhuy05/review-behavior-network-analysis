@@ -1,0 +1,6 @@
+finding,value
+network_size,"10,459 nodes, 76,443 edges"
+visualization_size,"1,500 nodes, 21,557 edges"
+visualization_note,"Visualization graph is a readable PageRank-based subgraph, not the full SNA network."
+top_anomaly_community,"{'community': 36.0, 'size': 14.0, 'avg_anomaly_rate': 0.2892857142857142, 'total_anomaly_count': 18.0, 'avg_pagerank': 9.039803257418204e-05, 'avg_clustering': 0.0169725123878213, 'avg_sentiment': 0.1282655952380952}"
+top_pagerank_user,"{'user_id': 'AFVQZQ8PW0L', 'degree_centrality': 0.2302814110186286, 'pagerank': 0.0313940469333199, 'betweenness': 0.2568765458062844, 'clustering': 0.0002980962130395, 'weighted_degree': 10276, 'anomaly_rate': 0.2913279132791327, 'anomaly_count': 645, 'review_count': 2214, 'avg_sentiment': 0.3647057813911473, 'main_category': 'Fiction', 'community': 5}"

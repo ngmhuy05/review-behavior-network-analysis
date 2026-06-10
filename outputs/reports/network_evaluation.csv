@@ -1,0 +1,2 @@
+nodes,edges,density,average_degree,average_clustering,louvain_communities,louvain_modularity,label_propagation_communities,label_propagation_modularity
+10093,75925,0.0014907927813152977,15.045080749033984,0.014267607864238538,44,0.6521238621035798,405,0.33492943671142794

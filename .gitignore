@@ -1,0 +1,23 @@
+# Large or reproducible data files
+data/raw/
+data/processed/
+data/network/
+
+# Notebook/runtime noise
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Local environments
+.venv/
+venv/
+env/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# Optional Gephi workspace files can be very large and machine-specific.
+*.gephi
